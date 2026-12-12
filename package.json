@@ -54,7 +54,7 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@fast-check/jest": "2.3.0",
+    "@fast-check/jest": "3.0.1",
     "@jest/globals": "30.5.2",
     "@tsconfig/node22": "22.0.6",
     "@tsconfig/strictest": "2.0.8",
