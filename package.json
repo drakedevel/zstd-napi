@@ -58,7 +58,7 @@
     "@jest/globals": "30.5.2",
     "@tsconfig/node22": "22.0.6",
     "@tsconfig/strictest": "2.0.8",
-    "@types/eslint-config-prettier": "6.11.3",
+    "@types/eslint-config-prettier": "10.1.8",
     "eslint": "10.14.0",
     "eslint-config-prettier": "10.1.8",
     "eslint-plugin-jest": "29.17.0",
